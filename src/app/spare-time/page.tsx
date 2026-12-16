@@ -43,9 +43,7 @@ export default function SpareTimePage() {
             Анонсы и события
           </Typography>
           <Typography align="center" sx={{ maxWidth: 967, fontSize: '20px', fontWeight: 500 }}>
-            Здесь нет высоких материй, только наша с вами повседневность. Гид по лучшим местам для
-            отдыха, честные советы по открытию своего дела без иллюзий, разговоры о деньгах на
-            пальцах и кулинарные батлы с поиском идеального маринада.
+            Площадка для отдыха, полезных советов, краеведческих заметок и легкого чтения.
           </Typography>
 
           <Box sx={{ display: 'flex', flexDirection: 'column', alignItems: 'center', mb: '50px' }}>

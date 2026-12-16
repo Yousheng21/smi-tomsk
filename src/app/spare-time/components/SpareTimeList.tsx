@@ -8,7 +8,7 @@ const events: PreviewCardProps[] = [
     date: { day: '12', month: 'августа' },
     district: 'Томск, пл. Новособорная',
     image: '/images/preview/preview1.png',
-    href: '/preview/1',
+    href: '/news/1',
     desc: 'Открытие в полдень на Новособорной, вечерний концерт и салют над Томью.',
   },
   {
@@ -16,7 +16,7 @@ const events: PreviewCardProps[] = [
     date: { day: '18', month: 'августа' },
     district: 'Асино, площадь Ленина',
     image: '/images/preview/preview2.png',
-    href: '/preview/2',
+    href: '/news/2',
     desc: 'Разбор мер поддержки, гранты до 5 млн рублей и защита проектов перед комиссией.',
   },
   {
@@ -24,7 +24,7 @@ const events: PreviewCardProps[] = [
     date: { day: '22', month: 'августа' },
     district: 'Колпашево, ДК «Лесопильщик»',
     image: '/images/preview/preview3.png',
-    href: '/preview/3',
+    href: '/news/3',
     desc: 'Разбор мер поддержки, гранты до 5 млн рублей и защита проектов перед комиссией.',
   },
   {
@@ -32,7 +32,7 @@ const events: PreviewCardProps[] = [
     date: { day: '12', month: 'августа' },
     district: 'Томск, пл. Новособорная',
     image: '/images/preview/preview1.png',
-    href: '/preview/4',
+    href: '/news/4',
     desc: 'Открытие в полдень на Новособорной, вечерний концерт и салют над Томью.',
   },
   {
@@ -40,7 +40,7 @@ const events: PreviewCardProps[] = [
     date: { day: '18', month: 'августа' },
     district: 'Асино, площадь Ленина',
     image: '/images/preview/preview2.png',
-    href: '/preview/5',
+    href: '/news/5',
     desc: 'Разбор мер поддержки, гранты до 5 млн рублей и защита проектов перед комиссией.',
   },
   {
@@ -48,7 +48,7 @@ const events: PreviewCardProps[] = [
     date: { day: '22', month: 'августа' },
     district: 'Колпашево, ДК «Лесопильщик»',
     image: '/images/preview/preview3.png',
-    href: '/preview/6',
+    href: '/news/6',
     desc: 'Разбор мер поддержки, гранты до 5 млн рублей и защита проектов перед комиссией.',
   },
 ];
