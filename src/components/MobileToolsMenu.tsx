@@ -52,11 +52,11 @@ export const tools = [
   },
   {
     title: 'О нас',
-    href: '/video',
+    href: '/about',
   },
   {
     title: 'Сотрудничество',
-    href: '/video',
+    href: '/cooperation',
   },
 ];
 

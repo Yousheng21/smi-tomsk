@@ -1,0 +1,450 @@
+.page {
+  width: 100%;
+  padding-bottom: 42px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+  color: #17191b;
+  background: #fff;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding-left: 16px;
+  padding-right: 16px;
+  margin: 0 !important;
+}
+
+.intro {
+  align-self: center;
+  max-width: 850px;
+  margin: 0 0 78px;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.introTitle {
+  margin: 0 0 22px !important;
+  font-size: 36px !important;
+  line-height: 1.2 !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.035em !important;
+}
+
+.introText,
+.sectionDescription {
+  color: #55595d;
+  font-size: 15px;
+  line-height: 1.65 !important;
+}
+
+.introText {
+  font-size: 18px !important;
+  font-weight: 500 !important;
+}
+
+.section {
+  margin-bottom: 80px;
+}
+
+.sectionHeading {
+  margin-bottom: 28px;
+}
+
+.sectionTitle {
+  margin: 0 0 20px !important;
+  font-size: clamp(23px, 32px, 32px) !important;
+  line-height: 1.2 !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.025em !important;
+}
+
+.sectionDescription {
+  margin: 0 !important;
+  font-size: 18px !important;
+}
+
+.publicationGrid,
+.supportGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.publicationCard,
+.communityCard,
+.supportCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 16px;
+  background: #f3f3f3;
+}
+
+.publicationCard {
+  min-height: 282px;
+  padding: 28px;
+}
+
+.mintCard {
+  background: #e7f2eb;
+}
+
+.cardTopline {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 27px;
+}
+
+.district {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #777b7e;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.district svg {
+  color: #07934e;
+}
+
+.roundArrow {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  place-items: center;
+  color: #07934e;
+  background: #fff;
+  border-radius: 50%;
+  text-decoration: none;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    transform 0.2s;
+}
+
+.mintCard .roundArrow {
+  color: #fff;
+  background: #078e4b;
+}
+
+.roundArrow:hover {
+  transform: translateX(2px);
+}
+
+.cardTitle,
+.communityTitle {
+  margin: 0 0 10px !important;
+  font-size: 26px !important;
+  line-height: 1.3 !important;
+  font-weight: 700 !important;
+}
+
+.cardText,
+.communityText,
+.supportCardText {
+  margin: 0 !important;
+  color: #303438;
+  font-size: 16px !important;
+  font-weight: 500;
+  line-height: 1.65 !important;
+}
+
+.cardText {
+  max-width: 390px;
+}
+
+.textLink {
+  margin-top: auto;
+  padding-top: 24px;
+  color: #078e4b;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.textLink:hover {
+  text-decoration: underline;
+}
+
+.communityGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.communityCard {
+  min-height: 282px;
+  padding: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 25px !important;
+  color: #777b7e;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+}
+
+.communityTitle {
+  font-size: 20px !important;
+  font-weight: 700 !important;
+}
+
+.socials {
+  display: flex;
+  gap: 9px;
+  margin-top: auto;
+  padding-top: 24px;
+}
+
+.social {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  color: #fff;
+  background: #414447;
+  border-radius: 7px;
+  text-decoration: none;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+
+.social:hover {
+  transform: translateY(-2px);
+  background: #078e4b;
+}
+
+.socialActive {
+  background: #0aaa60;
+}
+
+.siteMark {
+  width: 17px;
+  height: 17px;
+  border: 3px solid currentColor;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 0;
+}
+
+.vkMark {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.okMark {
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.supportSection {
+  margin-bottom: 32px;
+}
+
+.supportHeading {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.supportTitle {
+  margin: 0 0 20px !important;
+  font-size: clamp(23px, 32px, 32px) !important;
+  line-height: 1.25 !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.025em !important;
+}
+
+.supportDescription {
+  margin: 0 !important;
+  color: #777b7e;
+  font-size: 18px !important;
+  font-weight: 500 !important;
+  line-height: 1.5 !important;
+}
+
+.supportCard {
+  min-height: 282px;
+  padding: 28px;
+}
+
+.supportCardTitle {
+  margin: 0 0 12px !important;
+  font-size: 26px !important;
+  line-height: 1.3 !important;
+  font-weight: 700 !important;
+}
+
+.supportCardText {
+  max-width: 590px;
+}
+
+.greenButton {
+  min-height: 44px !important;
+  margin-top: auto !important;
+  padding: 0 18px !important;
+  color: #fff !important;
+  background: #078e4b !important;
+  border-radius: 24px !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+}
+
+.greenButton:hover {
+  background: #067a40 !important;
+}
+
+.newsCta {
+  display: flex;
+  min-height: 190px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 34px 28px;
+  color: #fff;
+  background: #078e4b;
+  border-radius: 16px;
+}
+
+.newsCtaTitle {
+  margin: 0 0 12px !important;
+  font-size: clamp(22px, 32px, 32px) !important;
+  line-height: 1.25 !important;
+  font-weight: 700 !important;
+}
+
+.newsCtaText {
+  margin: 0 !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  line-height: 1.6 !important;
+}
+
+.whiteButton {
+  flex: 0 0 auto;
+  min-height: 46px !important;
+  padding: 0 20px !important;
+  color: #078e4b !important;
+  background: #fff !important;
+  border-radius: 24px !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+}
+
+.whiteButton:hover {
+  background: #edf8f1 !important;
+}
+
+@media (max-width: 900px) {
+  .page {
+    padding-top: 42px;
+  }
+
+  .intro {
+    margin-bottom: 60px;
+  }
+
+  .communityGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .communityCard:last-child {
+    grid-column: 1 / -1;
+    min-height: 240px;
+  }
+
+  .section {
+    margin-bottom: 60px;
+  }
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding-top: 30px;
+  }
+
+  .intro {
+    margin-bottom: 48px;
+    padding: 0 18px;
+  }
+
+  .introTitle {
+    margin-bottom: 16px !important;
+  }
+
+  .introText,
+  .sectionDescription {
+    font-size: 14px !important;
+  }
+
+  .section {
+    margin-bottom: 48px;
+  }
+
+  .sectionHeading {
+    padding: 0 16px;
+    margin-bottom: 20px;
+  }
+
+  .publicationGrid,
+  .communityGrid,
+  .supportGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .publicationCard,
+  .communityCard,
+  .supportCard {
+    min-height: 0;
+    padding: 22px;
+  }
+
+  .publicationCard {
+    min-height: 250px;
+  }
+
+  .communityCard {
+    min-height: 250px;
+  }
+
+  .communityCard:last-child {
+    grid-column: auto;
+  }
+
+  .supportHeading {
+    padding: 0 16px;
+  }
+
+  .supportCard {
+    min-height: 240px;
+  }
+
+  .newsCta {
+    min-height: 0;
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 26px 22px;
+    border-radius: 14px;
+  }
+
+  .newsCtaText {
+    font-size: 14px !important;
+  }
+
+  .desktopBreak {
+    display: none;
+  }
+}

@@ -18,6 +18,7 @@ export default function VideoPage() {
             display: 'flex',
             flexDirection: 'column',
             gap: '32px',
+            alignItems: 'center',
             px: { xs: 2, xl: 0 },
             pb: { xs: '20px', lg: '72px' },
           }}
@@ -25,8 +26,9 @@ export default function VideoPage() {
           <Typography align="center" sx={{ fontSize: 36, fontWeight: 700, color: '#0D0D0D' }}>
             Видео
           </Typography>
-          <Typography align="center" sx={{ fontSize: '20px', fontWeight: 500 }}>
-            Видео — <b>СМИ</b>.Сердце района
+          <Typography align="center" sx={{ maxWidth: 967, fontSize: '20px', fontWeight: 500 }}>
+            Визуальная хроника жизни Томской области, репортажи с мест событий и видеоинтервью с
+            интересными спикерами.
           </Typography>
 
           <VideoScreenList />
