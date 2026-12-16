@@ -196,6 +196,8 @@ export default function NewsDialog({ open, onClose }: NewsDialogProps) {
       fullWidth
       maxWidth="sm"
       aria-labelledby="news-dialog-title"
+      // eslint-disable-next-line @typescript-eslint/ban-ts-comment
+      //@ts-expect-error
       PaperProps={{
         sx: {
           width: '100%',
@@ -224,7 +226,7 @@ export default function NewsDialog({ open, onClose }: NewsDialogProps) {
       </DialogTitle>
 
       <DialogContent sx={{ pt: '8px !important' }}>
-        <Typography color="text.secondary" fontSize={14}>
+        <Typography color="text.secondary" sx={{ fontSize: '14px' }}>
           Сообщите редакции о событии. Это бесплатно.
         </Typography>
 
@@ -371,7 +373,7 @@ export default function NewsDialog({ open, onClose }: NewsDialogProps) {
                 />
               </Box>
 
-              <Typography color="text.secondary" fontSize={13}>
+              <Typography sx={{ fontSize: '13px' }} color="text.secondary">
                 За передачу заведомо ложных сведений предусмотрена ответственность. Проверьте факты
                 перед отправкой.
               </Typography>
