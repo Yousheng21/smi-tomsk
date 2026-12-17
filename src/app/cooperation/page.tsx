@@ -16,7 +16,7 @@ export default function Page() {
       <Suspense fallback={null}>
         <Header />
       </Suspense>
-      <Container style={{ padding: 0 }} maxWidth="xl" sx={{ p: 0 }}>
+      <Container maxWidth="xl" sx={{ p: { xs: '0 24px', xl: 0 } }}>
         <CooperationPage />
       </Container>
       <Footer />

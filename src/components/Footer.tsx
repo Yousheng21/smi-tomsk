@@ -298,6 +298,19 @@ export const Footer = () => {
               >
                 Политика обработки персональных данных
               </Typography>
+              <Typography
+                component={'a'}
+                target="_blank"
+                href="https://design-code.ru/"
+                sx={{
+                  color: '#FFFFFF99',
+                  fontSize: 14,
+                  fontWeight: 500,
+                  textDecoration: 'underline',
+                }}
+              >
+                Сайт разработан в{' [ ДИЗАЙН / КОД ]'}
+              </Typography>
             </Stack>
           </Stack>
         </Stack>

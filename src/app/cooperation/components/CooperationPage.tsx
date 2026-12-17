@@ -131,8 +131,6 @@ export default function CooperationPage() {
     setFiles((old) => [...old, ...filtered].slice(0, max));
   };
 
-  console.log(payment);
-
   return (
     <main className={styles.page}>
       <section className={styles.intro} id="top">
@@ -143,7 +141,7 @@ export default function CooperationPage() {
         </p>
       </section>
 
-      <section className={styles.wrap} id="services">
+      <section id="services">
         <div className={styles.services}>
           {services.map((item, index) => (
             <article className={styles.service} key={item.id}>
@@ -158,7 +156,7 @@ export default function CooperationPage() {
         </div>
       </section>
 
-      <section className={`${styles.wrap} ${styles.application}`} id="application">
+      <section className={`${styles.application}`} id="application">
         <h2>Заявка на размещение</h2>
         <p className={styles.lead}>
           Выберите услугу, укажите, где разместить материал, и проверьте стоимость перед оплатой.
@@ -785,7 +783,7 @@ export default function CooperationPage() {
         </div>
       </section>
 
-      <section className={`${styles.wrap} ${styles.news}`}>
+      <section className={`${styles.news}`}>
         <h2>Есть новость для редакции?</h2>
         <p>
           Расскажите о событии, которое должно увидеть больше людей. Предложить новость можно
@@ -803,7 +801,6 @@ export default function CooperationPage() {
           justifyContent: 'space-between',
         }}
         component={'section'}
-        className={styles.wrap}
       >
         <Box component={'div'} sx={{ flex: 1 }} className={styles.contacts}>
           <h2>Отдел рекламы</h2>

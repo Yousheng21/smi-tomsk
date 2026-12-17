@@ -308,6 +308,8 @@ export default function NewsDialog({ open, onClose }: NewsDialogProps) {
                     color: '#096c37',
                     borderRadius: 2,
                     fontWeight: 800,
+                    boxShadow: 'none',
+                    '&:hover': { bgcolor: '#dce9dfa3', boxShadow: 'none' },
                   }}
                   size="small"
                   disabled={checkingFiles}
@@ -401,7 +403,8 @@ export default function NewsDialog({ open, onClose }: NewsDialogProps) {
               borderRadius: 99,
               fontWeight: 800,
               bgcolor: '#0e8743',
-              '&:hover': { bgcolor: '#096c37' },
+              boxShadow: 'none',
+              '&:hover': { bgcolor: '#096c37', boxShadow: 'none' },
             }}
           >
             Отправить новость
@@ -414,10 +417,11 @@ export default function NewsDialog({ open, onClose }: NewsDialogProps) {
             minHeight: 44,
             px: 2.5,
             borderRadius: 99,
+            boxShadow: 'none',
             fontWeight: 800,
             bgcolor: '#e9eeea',
             color: '#096c37',
-            '&:hover': { bgcolor: '#dce9df' },
+            '&:hover': { bgcolor: '#dce9df', boxShadow: 'none' },
           }}
         >
           Закрыть

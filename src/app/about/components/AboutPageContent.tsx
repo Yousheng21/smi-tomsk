@@ -1,9 +1,15 @@
+'use client';
+
 import PlaceOutlinedIcon from '@mui/icons-material/PlaceOutlined';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import TelegramIcon from '@mui/icons-material/Telegram';
 import { Box, Button, Container, Typography } from '@mui/material';
 import styles from '../about.module.css';
 import { IconSocialMax, IconSocialOK, IconSocialTg, IconSocialVK } from '@/components/icons/Icons';
+import NewsDialog from '@/app/cooperation/components/NewsDialog';
+import { useState } from 'react';
+import Link from 'next/link';
+import { useAppStore } from '@/store/appStore';
 
 type Social = 'site' | 'vk' | 'ok' | 'telegram';
 
@@ -12,15 +18,17 @@ const publications = [
     district: 'Томский район',
     title: '«Томское предместье»',
     description: 'Газета, которая держит руку на пульсе событий Томского района.',
-    href: '#tomskoye-predmestye',
+    href: '/',
     variant: 'light',
+    filter: 2,
   },
   {
     district: 'Верхнекетский район',
     title: '«Заря Севера»',
     description: 'Издание, рассказывающее о жизни, людях и ключевых новостях Верхнекетского района',
-    href: '#zarya-severa',
+    href: '/',
     variant: 'mint',
+    filter: 3,
   },
 ];
 
@@ -84,6 +92,10 @@ function SocialLinks({ active = false }: { active?: boolean }) {
 }
 
 export default function AboutPageContent() {
+  const { setFilter } = useAppStore();
+
+  const [open, setOpen] = useState(false);
+
   return (
     <Box component="main" className={styles.page}>
       <Container maxWidth={false} className={styles.container}>
@@ -92,7 +104,10 @@ export default function AboutPageContent() {
             О проекте «Сердце Сибири»
           </Typography>
           <Typography className={styles.introText}>
-            Страница знакомства с единым региональным порталом «Сердце Сибири».
+            Добро пожаловать на информационный портал «Сердце Сибири» – единую цифровую платформу,
+            объединяющую главных свидетелей и летописцев жизни городов и районов Томской области.
+            Наш сайт зарегистрирован как официальное сетевое издание (СМИ), предоставляющее
+            читателям проверенную, оперативную и социально значимую информацию.
           </Typography>
         </section>
 
@@ -108,32 +123,32 @@ export default function AboutPageContent() {
 
           <div className={styles.publicationGrid}>
             {publications.map((publication) => (
-              <article
-                key={publication.title}
-                className={`${styles.publicationCard} ${
-                  publication.variant === 'mint' ? styles.mintCard : ''
-                }`}
-              >
+              <article key={publication.title} className={`${styles.publicationCard}`}>
                 <div className={styles.cardTopline}>
                   <span className={styles.district}>
                     <PlaceOutlinedIcon sx={{ fontSize: 17 }} />
                     {publication.district}
                   </span>
-                  <a
+                  <Link
                     className={styles.roundArrow}
                     href={publication.href}
                     aria-label={`Перейти: ${publication.title}`}
+                    onClick={() => setFilter(publication.filter)}
                   >
                     <ArrowForwardIcon sx={{ fontSize: 21 }} />
-                  </a>
+                  </Link>
                 </div>
                 <Typography component="h3" className={styles.cardTitle}>
                   {publication.title}
                 </Typography>
                 <Typography className={styles.cardText}>{publication.description}</Typography>
-                <a className={styles.textLink} href={publication.href}>
+                <Link
+                  onClick={() => setFilter(publication.filter)}
+                  className={styles.textLink}
+                  href={publication.href}
+                >
                   Перейти к изданию
-                </a>
+                </Link>
               </article>
             ))}
           </div>
@@ -214,9 +229,13 @@ export default function AboutPageContent() {
               <br className={styles.desktopBreak} /> или истории из жизни вашего района.
             </Typography>
           </div>
-          <Button className={styles.whiteButton}>Предложить новость</Button>
+          <Button onClick={() => setOpen(true)} className={styles.whiteButton}>
+            Предложить новость
+          </Button>
         </section>
       </Container>
+
+      <NewsDialog open={open} onClose={() => setOpen(false)} />
     </Box>
   );
 }
