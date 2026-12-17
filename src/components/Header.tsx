@@ -5,7 +5,7 @@ import { IconLogo } from './icons/Icons';
 import MobileToolsMenu, { socialLinks, tools } from './MobileToolsMenu';
 import FmdGoodOutlinedIcon from '@mui/icons-material/FmdGoodOutlined';
 import SearchModal from './SearchModal';
-import { usePathname } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { Suspense, useState } from 'react';
 import { useAppStore } from '@/store/appStore';
@@ -14,12 +14,13 @@ import { filters } from '@/constants/constants';
 
 export const Header = () => {
   const pathName = usePathname();
-
+  const router = useRouter();
   const { filter } = useAppStore();
 
   const [open, setOpen] = useState(false);
 
   const currentFilter = filters.filter((i) => i.id === filter)[0];
+  console.log(filter);
 
   return (
     <Container style={{ padding: 0 }} maxWidth="xl" sx={{ p: 0 }}>
@@ -71,8 +72,7 @@ export const Header = () => {
             {tools.slice(1).map((tool) => (
               <ListItemButton
                 key={tool.href}
-                component="a"
-                href={tool.href}
+                onClick={() => router.push(tool.href)}
                 sx={{
                   mx: 0,
                   borderRadius: 2,

@@ -89,7 +89,7 @@
   padding: 28px;
 }
 
-.mintCard {
+.publicationCard:hover {
   background: #e7f2eb;
 }
 
@@ -130,12 +130,12 @@
     transform 0.2s;
 }
 
-.mintCard .roundArrow {
+.publicationCard:hover .roundArrow {
   color: #fff;
   background: #078e4b;
 }
 
-.roundArrow:hover {
+.publicationCard:hover .roundArrow {
   transform: translateX(2px);
 }
 
